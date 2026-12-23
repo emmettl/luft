@@ -31,8 +31,8 @@ const manifest=referenceRelease.manifest,airports=gunzipSync(await referenceRele
 if(hash(airports)!==manifest.references.airports.sha256)throw Error('Airport reference mismatch')
 await writeFile(join(work,'airports.csv'),airports)
 await writeFile(join(work,'land.geojson'),await referenceRelease.read(manifest.land))
-await run(process.execPath,[join(recorder,'scripts/capture-air-day.mjs'),'--date',date,'--store',join(work,'source')])
-await run(process.execPath,[join(recorder,'scripts/release-air-day.mjs'),'--date',date,'--store',join(work,'source'),'--airports',join(work,'airports.csv'),'--land',join(work,'land.geojson'),'--out',release])
+await run(process.execPath,[join(recorder,'scripts/capture-air-day.mjs'),'--date',date,'--store',join(work,'source'),'--unmanaged-storage'])
+await run(process.execPath,[join(recorder,'scripts/release-air-day.mjs'),'--date',date,'--store',join(work,'source'),'--airports',join(work,'airports.csv'),'--land',join(work,'land.geojson'),'--out',release,'--unmanaged-storage'])
 const verified=await verifyRelease(release,date)
 
 // The shared exporter accepts no reviews for a new day: candidates remain explicitly unreviewed.

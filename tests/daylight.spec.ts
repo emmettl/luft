@@ -14,7 +14,8 @@ for(const renderer of ['canvas','three'])test(`${renderer}: daylight toggles red
  await expect(page.getByRole('combobox',{name:'Aircraft renderer'})).toHaveValue(renderer)
  const toggle=page.getByRole('checkbox',{name:'Day / night shading'})
  await expect(toggle).toBeChecked()
- const pixel=()=>page.locator('.stage>canvas').first().evaluate((canvas:HTMLCanvasElement)=>Array.from(canvas.getContext('2d')!.getImageData(4,4,1,1).data))
+ // Sample the southern edge: the northern one can stay dark, or light, all day near a solstice.
+ const pixel=()=>page.locator('.stage>canvas').first().evaluate((canvas:HTMLCanvasElement)=>Array.from(canvas.getContext('2d')!.getImageData(4,canvas.height-5,1,1).data))
  const count=await page.locator('.count').innerText(),shaded=await pixel()
  expect(shaded[3]).toBeGreaterThan(0)
  await toggle.uncheck()

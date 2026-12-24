@@ -1,8 +1,8 @@
 {
-  "date": "2026-10-16",
-  "url": "https://github.com/emmettl/luft/releases/download/air-2026-10-16-v1/luft-air-2026-10-16-v1.tar.gz",
-  "bytes": 246262592,
-  "sha256": "8f0ca9a19c3ce79d379e94724bdebde31459424a00d62b17c51a1fa463359532",
-  "manifestSha256": "01379ec0cef85c6e4a4b74ecb39700887140ff095943798386fa3090aa20e46b",
-  "recorderCommit": "71df8088faaebe685559f9a3aaae46c61da15528"
+  "date": "2026-12-23",
+  "url": "https://github.com/emmettl/luft/releases/download/air-2026-12-23-v1/luft-air-2026-12-23-v1.tar.gz",
+  "bytes": 207972112,
+  "sha256": "9b5c78a713481340ddce0b3d43c7f207b38a5dac9c8b54816744ac509a42f541",
+  "manifestSha256": "a29d19f3ae2382ce06087403729a837e54b83b94e1ba206546e6584a21d8bcbd",
+  "recorderCommit": "72b863400a7eddc4039f7a58849269877feb3bde"
 }

@@ -1,24 +1,24 @@
 {
   "origin": {
-    "segments": 30824,
-    "observed": 18237,
+    "segments": 29819,
+    "observed": 17569,
     "corroborated": 0,
-    "candidate": 2788,
+    "candidate": 2484,
     "conflicting": 0,
-    "unknown": 9799,
-    "usable": 18237,
-    "unresolved": 12587,
-    "continentKnown": 18237
+    "unknown": 9766,
+    "usable": 17569,
+    "unresolved": 12250,
+    "continentKnown": 17569
   },
   "destination": {
-    "segments": 30824,
-    "observed": 18020,
+    "segments": 29819,
+    "observed": 16252,
     "corroborated": 0,
-    "candidate": 2948,
+    "candidate": 3256,
     "conflicting": 0,
-    "unknown": 9856,
-    "usable": 18020,
-    "unresolved": 12804,
-    "continentKnown": 18020
+    "unknown": 10311,
+    "usable": 16252,
+    "unresolved": 13567,
+    "continentKnown": 16252
   }
 }

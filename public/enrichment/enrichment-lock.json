@@ -1,8 +1,8 @@
 {
   "path": "enrichment/endpoints.json.gz.bin",
-  "bytes": 115382,
-  "decodedBytes": 1132087,
-  "sha256": "05f7e06b7b74fab3a2f88598cb0a9d4bbfd345faed9ee4c0b96a38f14e865ea4",
-  "date": "2026-12-28",
-  "sourceManifestSha256": "30cb860afb40ba3447856447e838a570c11b4b4473b475653dbd252df347e1f9"
+  "bytes": 115563,
+  "decodedBytes": 1135462,
+  "sha256": "f5fc5ae9ec82058388fb5929a10f976ae160372f64dddb7c5450cdb7a57091dc",
+  "date": "2026-12-29",
+  "sourceManifestSha256": "65c67b83c898ea04a46e35ac9a5c69f0147b684f5fb3b394a25ec522999320f7"
 }
